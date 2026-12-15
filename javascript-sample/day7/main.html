@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<script>
+    // task-1
+
+// let objarr = [
+//     { name: "JS", price: 5000 },
+//     { name: "CSS", price: 7000 },
+//     { name: "Node", price: 36000 },
+//     { name: "React", price: 12000 },
+//     { name: "HTML", price: 6000 }
+// ];
+
+// // find()
+// let firstMatch = objarr.find((item) => {
+//     return item.price >= 5000 && item.price <= 10000;
+// });
+
+// console.log("First match:", firstMatch);
+
+// // filter()
+// let allMatches = objarr.filter((item) => {
+//     return item.price >= 5000 && item.price <= 10000;
+// });
+
+// console.log("All matches:", allMatches);
+
+
+
+//task-2
+
+
+const cart = [
+    { name: "Keyboard", price: 800, quantity: 2 },
+    { name: "Mouse", price: 500, quantity: 0 },
+    { name: "Headset", price: 1200, quantity: 1 }
+];
+
+// Step 1: filter()
+// let selected = cart.filter((item) => {
+//     return item.quantity > 0;
+// });
+
+// // Step 2: map()
+// let products = selected.map((item) => {
+//     return {
+//         name: item.name,
+//         subtotal: item.price * item.quantity
+//     };
+// });
+
+// // Step 3: reduce()
+// let total = products.reduce((sum, item) => {
+//     return sum + item.subtotal;
+// }, 0);
+
+// // Print output
+// console.log("Products:", products);
+// console.log("Final Bill: ₹" + total);
+
+
+
+//task-3
+
+//task-1
+
+// const marks = [45, 60, 75];
+
+// const updatedMarks = marks.map((mark) => {
+//     mark + 5;
+// });
+
+// console.log(updatedMarks);
+
+
+// task-2
+
+// const marks = [45, 60, 75];
+
+// const updatedMarks = marks.map((mark) => {
+//     return mark + 5;
+// });
+
+// console.log(updatedMarks);
+
+
+//task-3
+
+updatedMarks.forEach((mark) => {
+    console.log(mark);
+});
+
+const marks = [45, 60, 75];
+
+// map()
+const updatedMarks = marks.map((mark) => {
+    return mark + 5;
+});
+
+console.log("Updated Marks:", updatedMarks);
+
+// forEach()
+updatedMarks.forEach((mark) => {
+    console.log(mark);
+});
+
+
+
+</script>
+
+
+</body>
+</html>
